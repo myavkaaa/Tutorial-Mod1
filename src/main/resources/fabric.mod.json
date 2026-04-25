@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "tutorialmod",
+	"version": "${version}",
+	"name": "Tutorial Mod",
+	"description": "This is my First Mod! Yay!",
+	"authors": [
+		"Myavkaaa!"
+	],
+	"contact": {
+		"homepage": "https://myavkaaa.net/",
+		"sources": "https://github.com/Tutorials-By-Kaupenjoe/Fabric-Tutorial-1.21.X"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/tutorialmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.myavkaaa.tutorialmod.TutorialMod"
+		],
+		"fabric-datagen": [
+			"net.myavkaaa.tutorialmod.TutorialModDataGenerator"
+		],
+		"client": [
+			"net.myavkaaa.tutorialmod.TutorialModClient"
+		]
+	},
+	"mixins": [
+		"tutorialmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
